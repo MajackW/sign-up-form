@@ -8,6 +8,7 @@
     padding: 0;
     margin: 0;
     box-sizing: content-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 .container {
     display: flex;
@@ -20,15 +21,17 @@
     background-image: url("images/backgound_odin.jpg");
     background-size: cover;
     height: 100vh;
+    padding: 0;
+    margin: 0;
 }
 p {
     font-weight: bold;
     font-size: 1.2rem;
 }
 .login {
-    width: 60%;
-    padding: 150px 50px;
+    /**padding: 150px 50px;**/
     background-color: #fafafa;
+    flex: 1;
 }
 form label {
     display: block;
@@ -56,6 +59,8 @@ input {
     width: 70%;
     padding: 5px;
     font-size: 1rem;
+    border-radius: 4px;
+    border: 1px solid grey;
 }
 button {
     width: 200px;
@@ -64,7 +69,7 @@ button {
     background-color: #596D48;
     color: white;
     font-size: 1rem;
-    margin-top: 10px;
+    margin: 30px 0px;
 }
 span {
     font-size: 18px;
@@ -93,10 +98,32 @@ a {
 img {
     height: 100%;
     width: auto;
+
 }
 legend {
     display: block;
     width: 100%;
     font-size: 22px;
     font-weight: 600;
+}
+.hero{
+    padding: 150px 0 0 50px;
+    width: 70%;
+}
+section, .cta {
+    padding-left: 50px;
+}
+.input input:focus {
+    outline: none;
+    border: 2px solid blue;
+    box-shadow: 0px 8px 10px rgba(0,0,0,0.3);
+}
+.password:focus:invalid {
+    outline: none;
+    border: 2px solid red;
+}
+.password:focus:valid {
+    outline: none;
+    border: 2px solid blue;
+    box-shadow: 0px 8px 10px rgba(0,0,0,0.3); 
 }

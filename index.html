@@ -15,40 +15,40 @@
         </div>
     </div>
     <div class="login">
-        <p>
+        <p class="hero">
             This is not a real online service! You know you need
             something like this in your life to help you realize
             your deepest dreams.<br>Sign up <i>now</i> to get started.
         </p>
-        <p>You <i>know</i> you want to.</p>
+        <p class="cta">You <i>know</i> you want to.</p>
         <section>
             <form action="#">
                 
                 <section class="entry_field">
                     <legend>Let's do this!</legend>
-                    <p>
+                    <p class="input">
                     <label for="firstname">FIRST NAME</label>
                     <input type="text" id="firstname">
                     </p>
-                    <p>
+                    <p class="input">
                     <label for="lastname">LAST NAME</label>
                     <input type="text" id="lastname">
                     </p>
-                    <p>
+                    <p class="input">
                     <label for="mail">EMAIL</label>
                     <input type="email" id="mail">
                     </p>
-                    <p>
+                    <p class="input">
                     <label for="phone">PHONE NUMBER</label>
                     <input type="tel" id="phone">
                     </p>
                     <p>
                     <label for="password">PASSWORD</label>
-                    <input type="password" id="password">
+                    <input type="password" id="password" class="password" required minlength="8">
                     </p>
                     <p>
                     <label for="confirm_password">CONFIRM PASSWORD</label>
-                    <input type="password">
+                    <input type="password" class="password" id="confirm_password" required minlength="8">
                     </p>
                 </section>
                 <button type="submit">Create Account</button>
